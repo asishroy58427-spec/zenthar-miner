@@ -1,0 +1,7 @@
+{
+  "pool": "127.0.0.1:3333",
+  "wallet": "ZTH6aV6hQ7hR2UYREpiqxpCf4akFc6Ms",
+  "worker": "worker1",
+  "threads": 2,
+  "url": "https://zenthar-zenthar.hf.space"
+}

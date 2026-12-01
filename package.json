@@ -1,0 +1,11 @@
+{
+  "name": "zenthar-miner",
+  "version": "1.0.0",
+  "description": "Zenthar (ZTH) CPU miner - XMRig style",
+  "main": "src/index.js",
+  "bin": { "zenthar-miner": "src/index.js" },
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}
